@@ -5,11 +5,11 @@
 
   
 
-<h2 align="center">
+<h1 align="center" style="font-size:24px">
  Not sure why you're looking at my profile, but there's more to come here soon! 
 
  
 
 ![image](https://www.icegif.com/wp-content/uploads/icegif-1323.gif)
 
-</h2>
+</h1>
