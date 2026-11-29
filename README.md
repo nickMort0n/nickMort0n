@@ -5,9 +5,9 @@
 
   
 
-<h1 align="center">
- why is anyone looking at my profile? 
+<h3 align="center">
+ Not sure why you're looking at my profile, but there's more to come here soon! 
 
-![image](https://i.pinimg.com/736x/21/44/49/2144493792d2d8f5dd3d524346e58d36.jpg)
+![image](https://www.icegif.com/wp-content/uploads/icegif-1323.gif)
 
-</h1>
+</h3>
