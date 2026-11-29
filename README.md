@@ -5,8 +5,8 @@
 
   
 
-<h1>
- Not sure why you're looking at my profile, but there's more to come here soon!
+<h1 align="center">
+  Not much here right now, but there's more coming soon!
  
 
 ![image](https://www.icegif.com/wp-content/uploads/icegif-1323.gif)
