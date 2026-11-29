@@ -5,7 +5,7 @@
 
   
 
-<h1 align="center", style="font-size:20">
+<h1>
  Not sure why you're looking at my profile, but there's more to come here soon!
  
 
