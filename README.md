@@ -15,6 +15,6 @@
 <h1 align="center">
  why is anyone looking at my profile? 
 
-![image](https://i.pinimg.com/originals/04/58/93/0458930fcf50fbbdf3c6babf12812156.gif)
+![image](https://media1.tenor.com/images/21163d741fca94e248bd29d6d05eff9a/tenor.gif?itemid=17303364)
 
 </h1>
